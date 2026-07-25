@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img">
+  <g fill="none" stroke="#4A4038" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+
+    <rect x="34" y="66" width="252" height="92" rx="6" fill="#E7DED0"/>
+    <rect x="46" y="78" width="104" height="68" rx="4" fill="#fff"/>
+    <circle cx="98" cy="112" r="26" fill="#F0DEC2" stroke="#BC7A3C"/>
+    <circle cx="98" cy="112" r="7" fill="#BC7A3C" stroke="none"/>
+    <path d="M98 89v10M98 125v10M75 112h10M111 112h10M82 96l7 7M107 121l7 7M114 96l-7 7M89 121l-7 7"/>
+    <rect x="162" y="78" width="112" height="68" rx="4" fill="#fff"/>
+    <circle cx="218" cy="112" r="26" fill="#F0DEC2" stroke="#BC7A3C"/>
+    <circle cx="218" cy="112" r="7" fill="#BC7A3C" stroke="none"/>
+    <path d="M218 89v10M218 125v10M195 112h10M231 112h10M202 96l7 7M227 121l7 7M234 96l-7 7M209 121l-7 7"/>
+    <path d="M60 158v14h16v-14M232 158v14h16v-14" fill="#E7DED0"/>
+    <rect x="34" y="52" width="252" height="14" rx="3" fill="#fff"/>
+    <path d="M120 66V52M180 66V52"/>
+  </g>
+</svg>
